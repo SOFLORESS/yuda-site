@@ -106,3 +106,6 @@ main section h3 { margin-top: 32px; }
 .about img { width: 160px; height: 160px; object-fit: cover; border-radius: 50%; border: 1px solid var(--line); background: var(--raised); }
 .about h3 { margin: 0 0 2px; }
 @media (max-width: 560px) { .about { grid-template-columns: 1fr; } .about img { width: 120px; height: 120px; } }
+
+/* Vertical (phone-shaped) screenshots: keep them narrow so they don't fill the screen. */
+.steps .shot.tall { max-width: 340px; }
