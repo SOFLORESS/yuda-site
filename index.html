@@ -1,1 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yuda</title>
+  <meta name="description" content="An AI Assistant built to work for you — optimize your schedule, organize your thoughts, all in one place.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 1. Headline, pitch, button to the live app -->
+  <header class="hero">
+    <div class="wrap">
+      <h1 class="logo">Yuda</h1>
+      <p class="pitch">An AI Assistant built to work for you — optimize your schedule, organize your thoughts, all in one place.</p>
+      <p><a class="button" href="https://e190bo-final-project.onrender.com/">Try Yuda</a></p>
+    </div>
+  </header>
 
+  <main>
+    <!-- 2. Embedded YouTube video -->
+    <section class="wrap" aria-labelledby="video-heading">
+      <h2 id="video-heading">See it in action</h2>
+      <div class="video">
+        <iframe src="https://www.youtube-nocookie.com/embed/4pC1yPeXT_U" title="Yuda demo video"
+          loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <!-- 3. The problem and who has it -->
+    <section class="wrap" aria-labelledby="problem-heading">
+      <h2 id="problem-heading">The problem</h2>
+      <p>
+        Yuda is for those who find themselves making endless lists of things they need to do and need
+        to remember. It's meant to be an outlet for people who can't take the time to organize and
+        optimize their schedules.
+      </p>
+      <p class="pov">
+        <span class="label">Point of view</span>
+        Students in STEM (Mudd students) need an effective organization system in order to effectively
+        execute their daily commitments.
+      </p>
+      <figure class="quote">
+        <blockquote>
+          <p>“It is minimalistic.”</p>
+          <p>“I enjoy that it is not as overwhelming and that I can theoretically tell Yuda about any ideas
+            or schedule time blocks on the go with the chatbox.”</p>
+        </blockquote>
+        <figcaption>Junior engineering student, Texas A&amp;M</figcaption>
+      </figure>
+    </section>
+
+    <!-- 4. How it works, with screenshots -->
+    <section class="wrap" aria-labelledby="how-heading">
+      <h2 id="how-heading">How it works</h2>
+      <ol class="steps">
+        <li>
+          <h3>Type a brain dump</h3>
+          <p>Write everything on your mind in the Brain dump tab and press Enter. Ideas that aren't to-dos
+            land in the Notes &amp; ideas tab.</p>
+          <figure class="shot">
+            <img src="images/brain-dump-notes.png" width="1200" height="800" loading="lazy"
+              alt="A brain dump in the chat panel, and the ideas from it listed in the Notes and ideas tab.">
+            <figcaption>Ideas from a brain dump show up under Notes &amp; ideas.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="images/brain-dump-redirect.png" width="1200" height="800" loading="lazy"
+              alt="A brain dump asking to change a deadline, and Yuda's reply pointing to the Chat tab.">
+            <figcaption>Asking the brain dump to change a deadline? Yuda points you to the chat instead.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <h3>Get a to-do list</h3>
+          <p>Yuda turns the dump into to-dos, split into Unscheduled, Scheduled and Done. Sort them by
+            priority, deadline or newest.</p>
+          <figure class="shot">
+            <img src="images/clarifying-questions.png" width="1200" height="800" loading="lazy"
+              alt="An unscheduled to-do with clarifying questions from Yuda about it.">
+            <figcaption>Yuda asks clarifying questions about an unscheduled to-do.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <h3>Get a proposed schedule</h3>
+          <p>Import your Google and/or Apple calendars, pick the to-dos you want to plan, and Yuda proposes
+            time blocks around your commitments. Nothing is added until you confirm it.</p>
+        </li>
+        <li>
+          <h3>Ask the chat</h3>
+          <p>Ask a question or for a change. Yuda suggests changes with <strong>Confirm</strong> and
+            <strong>Dismiss</strong> buttons, and <strong>Reply</strong> lets you answer an earlier message.</p>
+          <figure class="shot">
+            <img src="images/chat-busy.png" width="1200" height="800" loading="lazy"
+              alt="A chat where the user asks if they are free at a certain time and Yuda says they are busy.">
+            <figcaption>Ask whether you're free at a certain time, and Yuda tells you if you're busy.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="images/chat-due-this-week.png" width="1200" height="800" loading="lazy"
+              alt="A chat where the user asks what's due this week and Yuda lists the tasks due.">
+            <figcaption>Ask "What's due this week?" and Yuda lists what's coming up.</figcaption>
+          </figure>
+        </li>
+      </ol>
+    </section>
+
+    <!-- 5. How it got here: design process photos -->
+    <section class="wrap" aria-labelledby="process-heading">
+      <h2 id="process-heading">How it got here</h2>
+      <h3>Starting big</h3>
+      <p>
+        My first idea for Yuda was ambitious, so I had to settle on its core. I wanted Yuda to be a
+        stress-free, minimal way for users to keep track of their daily commitments and get tasks done.
+        Most of all, I wanted it to act as a reflection of the user's brain, so their time could be as
+        organized as possible.
+      </p>
+      <div class="gallery">
+        <figure class="shot">
+          <img src="images/sketch-1.png" width="1200" height="900" loading="lazy"
+            alt="Rough sketch of Yuda's first screen with only three buttons: Schedule, Brain and Chat.">
+          <figcaption>The first screen: just three buttons, Schedule, Brain and Chat.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="images/sketch-2.png" width="1200" height="900" loading="lazy"
+            alt="Rough sketch of the page that opens after clicking Schedule.">
+          <figcaption>The page that opens after clicking Schedule.</figcaption>
+        </figure>
+      </div>
+
+      <h3>Everything on one screen</h3>
+      <p>
+        Earlier designs split Yuda across pages and tabs, so my first solid prototype went the other way
+        and displayed every feature at once. It quickly became overwhelming. I also hadn't considered that
+        a first-time user might not know what Yuda is for, which is why each box in the app now has a small
+        "?" that explains it.
+      </p>
+      <div class="gallery">
+        <figure class="shot">
+          <img src="images/figma-1.png" width="1600" height="1000" loading="lazy"
+            alt="Figma mockup of Yuda with a chatbot in the left panel and a blank workspace beside it.">
+          <figcaption>A blank workspace, with the chatbot in the left panel.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="images/figma-2.png" width="1600" height="1000" loading="lazy"
+            alt="Figma mockup of a built schedule, with the user asking the chatbot in the left panel to modify it.">
+          <figcaption>A built schedule, with the user asking the chatbot for changes.</figcaption>
+        </figure>
+      </div>
+
+      <h3>Brain dump or chat?</h3>
+      <p>
+        That prototype had two chat boxes: one for brain dumps, and one for questions and schedule changes.
+        The difference wasn't clear, because the brain dump started taking on things the chat could do,
+        which raised the question of why a brain dump was needed at all. So I made the brain dump only
+        take brain dumps. Yuda organizes what you write into Notes &amp; ideas or Unscheduled tasks, and if
+        a brain dump asks for a change, Yuda points you to the chat.
+      </p>
+
+      <h3>Where it is now</h3>
+      <p>
+        Testing shaped the rest. Chat replies used to be long, and Yuda asked for permission several times
+        before offering a change, so replies are now short and come with Confirm and Dismiss on the first
+        ask. The to-do list was split into Unscheduled, Scheduled and Done, and the look moved from a dark
+        theme to a light one, with the chat beside a schedule and a to-do list that expand when you open them.
+      </p>
+    </section>
+
+    <!-- 6. How it's built (facts from the app's repo; to be confirmed) -->
+    <section class="wrap" aria-labelledby="built-heading">
+      <h2 id="built-heading">How it's built</h2>
+      <dl class="stack">
+        <div><dt>Backend</dt><dd>Python, FastAPI and SQLModel</dd></div>
+        <div><dt>AI</dt><dd>Claude, through Anthropic's Messages API</dd></div>
+        <div><dt>Database</dt><dd>SQLite locally, Neon Postgres in production</dd></div>
+        <div><dt>Frontend</dt><dd>Plain HTML, CSS and JavaScript</dd></div>
+        <div><dt>Deployment</dt><dd>Docker on Render</dd></div>
+        <div><dt>Testing</dt><dd>pytest</dd></div>
+      </dl>
+    </section>
+
+    <!-- 7. About me -->
+    <section class="wrap" aria-labelledby="about-heading">
+      <h2 id="about-heading">About me</h2>
+      <div class="about">
+        <img src="images/me.jpg" width="400" height="400" loading="lazy" alt="Portrait of Sofia (Fia) Flores.">
+        <div>
+          <h3>Sofia (Fia) Flores</h3>
+          <p class="muted">Engineering, Harvey Mudd College, Class of 2027</p>
+          <p>
+            I've always been interested in productivity: the methods and systems people build for themselves
+            to remove the friction between planning a task and actually doing it. Yuda is my take on that.
+          </p>
+          <p><a href="https://www.linkedin.com/in/sofia-andrea-flores/">LinkedIn</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
