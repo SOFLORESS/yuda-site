@@ -109,3 +109,6 @@ main section h3 { margin-top: 32px; }
 
 /* Vertical (phone-shaped) screenshots: keep them narrow so they don't fill the screen. */
 .steps .shot.tall { max-width: 340px; }
+/* Two vertical screenshots next to each other; they stack on narrow screens. */
+.shot-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 300px)); gap: 24px; margin-top: 18px; }
+.shot-pair .shot { margin-top: 0; }
